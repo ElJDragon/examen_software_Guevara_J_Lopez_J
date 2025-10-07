@@ -3,6 +3,7 @@ namespace Examen.Classes.Paymethods;
 
 public class GL_Card : I_GL_PaymentMethods
 {
+    //1. SRP Repsonsabilidad para pago con tarjeta
     internal int _GL_Mount;
     public GL_Card(int mount)
     {

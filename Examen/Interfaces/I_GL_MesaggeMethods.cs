@@ -2,5 +2,6 @@
 
 public interface I_GL_MesaggeMethods
 {
-    public void Mesagge();
+    //3. ISP Crear interface separadas paracad afuncion
+     public void Mesagge();
 }

@@ -9,9 +9,13 @@ public class Program
 {
     static void Main(string[] args)
     {
+        //Interfaz generalMensajes    Aplicacion de Email
         I_GL_MesaggeMethods email = new GL_Email();
+        //Interfaz generalPagos        Aplicacion de Cash
         I_GL_PaymentMethods paycash = new GL_Cash(5);
+        //
         GL_NotificationService notification = new GL_NotificationService(email,paycash);
+
         notification.ProcessNotification();
 
         I_GL_MesaggeMethods sms = new GL_SMS();
