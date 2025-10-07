@@ -1,0 +1,14 @@
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\bin\Debug\net9.0\Examen.exe
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\bin\Debug\net9.0\Examen.deps.json
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\bin\Debug\net9.0\Examen.runtimeconfig.json
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\bin\Debug\net9.0\Examen.dll
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\bin\Debug\net9.0\Examen.pdb
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\obj\Debug\net9.0\Examen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\obj\Debug\net9.0\Examen.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\obj\Debug\net9.0\Examen.AssemblyInfo.cs
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\obj\Debug\net9.0\Examen.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\obj\Debug\net9.0\Examen.dll
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\obj\Debug\net9.0\refint\Examen.dll
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\obj\Debug\net9.0\Examen.pdb
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\obj\Debug\net9.0\Examen.genruntimeconfig.cache
+C:\Users\User\Documents\Joshua Universidad\Quinto\Patrones\Examen\Examen\obj\Debug\net9.0\ref\Examen.dll

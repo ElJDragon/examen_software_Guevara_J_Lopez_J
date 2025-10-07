@@ -7,7 +7,7 @@ public class GL_MessageManager
     internal readonly I_GL_MesaggeMethods _MesaggeMethods;
     public GL_MessageManager(I_GL_MesaggeMethods method)
     {
-        method = _MesaggeMethods;
+        _MesaggeMethods = method;
     }
     public void ShowMessage()
     {

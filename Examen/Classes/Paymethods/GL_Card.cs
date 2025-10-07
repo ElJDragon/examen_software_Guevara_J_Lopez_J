@@ -6,7 +6,7 @@ public class GL_Card : I_GL_PaymentMethods
     internal int _GL_Mount;
     public GL_Card(int mount)
     {
-        mount=_GL_Mount;
+       _GL_Mount = mount;
     }
     public void pay()
     {
