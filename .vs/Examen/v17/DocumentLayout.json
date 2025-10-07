@@ -3,8 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\services\\gl_paymethodmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\services\\gl_paymethodmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\services\\gl_messagemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\services\\gl_messagemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\messagemethods\\gl_whatsapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\messagemethods\\gl_whatsapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\messagemethods\\gl_sms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\messagemethods\\gl_sms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\messagemethods\\gl_email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\messagemethods\\gl_email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\paymethods\\gl_card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\paymethods\\gl_card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\paymethods\\gl_cash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\paymethods\\gl_cash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\paymethods\\gl_transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\paymethods\\gl_transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\interfaces\\i_gl_mesaggemethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -13,22 +45,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\interfaces\\i_gl_paymentmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\interfaces\\i_gl_paymentmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\paymethods\\gl_cash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\paymethods\\gl_cash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\paymethods\\gl_card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\paymethods\\gl_card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\classes\\paymethods\\gl_transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\classes\\paymethods\\gl_transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\examen\\examen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8A72B74B-C537-4702-A279-8AB7FE490B8D}|Examen\\Examen.csproj|solutionrelative:examen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,32 +54,80 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{6d52cee1-a15c-42fd-8d30-faacc8d1dd02}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GL_PayMethodManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\Services\\GL_PayMethodManager.cs",
+              "RelativeDocumentMoniker": "Examen\\Classes\\Services\\GL_PayMethodManager.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\Services\\GL_PayMethodManager.cs",
+              "RelativeToolTip": "Examen\\Classes\\Services\\GL_PayMethodManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:24:15.969Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
+              "Title": "GL_MessageManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\Services\\GL_MessageManager.cs",
+              "RelativeDocumentMoniker": "Examen\\Classes\\Services\\GL_MessageManager.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\Services\\GL_MessageManager.cs",
+              "RelativeToolTip": "Examen\\Classes\\Services\\GL_MessageManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:16:11.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GL_Whatsapp.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\MessageMethods\\GL_Whatsapp.cs",
+              "RelativeDocumentMoniker": "Examen\\Classes\\MessageMethods\\GL_Whatsapp.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\MessageMethods\\GL_Whatsapp.cs",
+              "RelativeToolTip": "Examen\\Classes\\MessageMethods\\GL_Whatsapp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:12:59.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GL_Email.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\MessageMethods\\GL_Email.cs",
+              "RelativeDocumentMoniker": "Examen\\Classes\\MessageMethods\\GL_Email.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\MessageMethods\\GL_Email.cs",
+              "RelativeToolTip": "Examen\\Classes\\MessageMethods\\GL_Email.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:09:28.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "GL_SMS.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\MessageMethods\\GL_SMS.cs",
               "RelativeDocumentMoniker": "Examen\\Classes\\MessageMethods\\GL_SMS.cs",
               "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\MessageMethods\\GL_SMS.cs",
               "RelativeToolTip": "Examen\\Classes\\MessageMethods\\GL_SMS.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-07T15:54:15.685Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 9,
               "Title": "I_GL_MesaggeMethods.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Interfaces\\I_GL_MesaggeMethods.cs",
               "RelativeDocumentMoniker": "Examen\\Interfaces\\I_GL_MesaggeMethods.cs",
@@ -76,7 +140,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "GL_Cash.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\Paymethods\\GL_Cash.cs",
               "RelativeDocumentMoniker": "Examen\\Classes\\Paymethods\\GL_Cash.cs",
@@ -89,7 +153,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "GL_Card.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\Paymethods\\GL_Card.cs",
               "RelativeDocumentMoniker": "Examen\\Classes\\Paymethods\\GL_Card.cs",
@@ -102,20 +166,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "GL_Transfer.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\Paymethods\\GL_Transfer.cs",
               "RelativeDocumentMoniker": "Examen\\Classes\\Paymethods\\GL_Transfer.cs",
               "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Classes\\Paymethods\\GL_Transfer.cs",
               "RelativeToolTip": "Examen\\Classes\\Paymethods\\GL_Transfer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-07T15:37:07.01Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 10,
               "Title": "I_GL_PaymentMethods.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Interfaces\\I_GL_PaymentMethods.cs",
               "RelativeDocumentMoniker": "Examen\\Interfaces\\I_GL_PaymentMethods.cs",
@@ -128,13 +192,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Program.cs",
               "RelativeDocumentMoniker": "Examen\\Program.cs",
               "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\Examen\\Examen\\Program.cs",
               "RelativeToolTip": "Examen\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-07T15:22:09.084Z",
               "EditorCaption": ""
